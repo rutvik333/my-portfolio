@@ -1,5 +1,119 @@
 [
   {
+    "slug": "elitequestdistribution",
+    "name": "Elite Quest Distribution",
+    "url": "elitequestdistribution/index.html",
+    "category": "E-Commerce & Toy Retail",
+    "tech": [
+      "HTML5 / CSS3",
+      "Modern JavaScript",
+      "Multi-Concept UI",
+      "Interactive Bag & Wishlist",
+      "Gift Finder",
+      "Responsive Design"
+    ],
+    "description": "Multi-concept wholesale and retail toy storefront featuring three bespoke homepage directions (Toy Parade, The Playroom, and Quest Galaxy) with interactive cart, gift finder, and category navigation.",
+    "pages": [
+      {
+        "id": 1,
+        "title": "Homepage Options Hub",
+        "page_name": "Elite Quest Distribution | Homepage Options",
+        "url": "../elitequestdistribution/index.html",
+        "image": "assets/projects/elitequestdistribution/page_1.png",
+        "description": "Interactive options portal presenting three distinct storefront design directions (Option 1: Toy Parade, Option 2: The Playroom, Option 3: Quest Galaxy) for client selection."
+      },
+      {
+        "id": 2,
+        "title": "Option 1: Toy Parade",
+        "page_name": "Elite Quest Distribution | Toy Parade",
+        "url": "../elitequestdistribution/option1.html",
+        "image": "assets/projects/elitequestdistribution/page_2.png",
+        "description": "Bright, playful storefront concept with sky-blue hero artwork, Nunito & Poppins typography, category explorer, and interactive shopping bag drawer."
+      },
+      {
+        "id": 3,
+        "title": "Option 2: The Playroom",
+        "page_name": "Elite Quest Distribution | The Playroom",
+        "url": "../elitequestdistribution/option2.html",
+        "image": "assets/projects/elitequestdistribution/page_3.png",
+        "description": "Warm sage and cream editorial storefront spotlighting wooden blocks, creative kits, and Fraunces serif display typography."
+      },
+      {
+        "id": 4,
+        "title": "Option 3: Quest Galaxy",
+        "page_name": "Elite Quest Distribution | Quest Galaxy",
+        "url": "../elitequestdistribution/option3.html",
+        "image": "assets/projects/elitequestdistribution/page_4.png",
+        "description": "Cosmic space-adventure storefront concept with Space Grotesk headers, price-tier gift finder ('Choose your cargo'), and planet-themed category navigation."
+      },
+      {
+        "id": 5,
+        "title": "Catalog & Top Picks",
+        "page_name": "Product Catalog & Gift Finder",
+        "url": "../elitequestdistribution/option1.html",
+        "image": "assets/projects/elitequestdistribution/page_5.png",
+        "description": "Curated product grid showcasing Dottie the Dino, Sunny Dump Truck, Stacking Rainbow, and Lilac the Bunny with wishlist hearts and instant add-to-bag interactions."
+      }
+    ]
+  },
+  {
+    "slug": "hillside",
+    "name": "Hillside Glass",
+    "url": "hillside/index.html",
+    "category": "Wholesale & Dispensary Glass",
+    "tech": [
+      "HTML5 / CSS3",
+      "Modern JavaScript",
+      "B2B Wholesale Catalog",
+      "Multi-Concept UI",
+      "Saved Pieces & Cart",
+      "Responsive Design"
+    ],
+    "description": "B2B wholesale glassware distribution platform showcasing 1,400+ SKUs across three tailored storefront concepts, spotlighting The Twisted Series 16-inch beakers, retailer accounts, and interactive catalog filtering.",
+    "pages": [
+      {
+        "id": 1,
+        "title": "Homepage Options Hub",
+        "page_name": "Hillside Glass | Homepage Options",
+        "url": "../hillside/index.html",
+        "image": "assets/projects/hillside/page_1.png",
+        "description": "Client design comparison hub showcasing all three wholesale storefront concepts side-by-side for Hillside Glass."
+      },
+      {
+        "id": 2,
+        "title": "Option 1: Sidebar Catalog",
+        "page_name": "Hillside Glass | Classic Wholesale Catalog",
+        "url": "../hillside/option1.html",
+        "image": "assets/projects/hillside/page_2.png",
+        "description": "Structured B2B storefront featuring persistent left category rail (Water pipes, Rigs, Hand pipes, Accessories), dark crimson hero, and retailer account access."
+      },
+      {
+        "id": 3,
+        "title": "Option 2: Dark Showcase",
+        "page_name": "Hillside Glass | Twisted Beakers Showcase",
+        "url": "../hillside/option2.html",
+        "image": "assets/projects/hillside/page_3.png",
+        "description": "High-contrast dark stage layout spotlighting the 16-inch Twisted Beakers collection in five finishes alongside full-width search and wholesale portals."
+      },
+      {
+        "id": 4,
+        "title": "Option 3: Editorial Gallery",
+        "page_name": "Hillside Glass | Editorial Wholesale Catalog",
+        "url": "../hillside/option3.html",
+        "image": "assets/projects/hillside/page_4.png",
+        "description": "Warm sunlit travertine editorial layout ('The Twisted Series') with serif italic display typography, category tabs, and streamlined cart drawer."
+      },
+      {
+        "id": 5,
+        "title": "Catalog & Glass Spotlight",
+        "page_name": "Shop the Catalog & Product Detail",
+        "url": "../hillside/option3.html",
+        "image": "assets/projects/hillside/page_5.png",
+        "description": "Filterable wholesale product grid and 'Glass in detail' spotlight featuring 16-inch Twisted Beaker Iridescent, Eye of the Pyramid Rig, and Orbiter Milky Blue."
+      }
+    ]
+  },
+  {
     "slug": "pitstopdeiseil",
     "name": "Pit Stop Deiseil - Concept 1",
     "url": "pit-stop-deiseil/index.html",
